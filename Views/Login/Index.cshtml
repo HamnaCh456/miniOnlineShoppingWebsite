@@ -1,0 +1,24 @@
+<h2>Welcome back @ViewBag.UserName</h2>
+
+<!-- ✅ Correctly wrapped style block -->
+<style>
+.logout-btn {
+    display: inline-block;
+    background-color: crimson;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.logout-btn:hover {
+    background-color: darkred;
+}
+</style>
+
+<!-- ✅ Button link (use tag helpers to route to LoginController.Logout) -->
+<a asp-controller="Login" asp-action="Logout" class="logout-btn">Logout</a>
+<a asp-controller="Shop" asp-action="Index" class="logout-btn">View Products</a>

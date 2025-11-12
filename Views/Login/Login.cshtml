@@ -1,0 +1,14 @@
+@model StateManagement.Models.User
+@{
+    ViewData["Title"] = "Login";
+}
+
+<h2>Login Page</h2>
+
+<form method="post" action="/Login">
+    <label>Enter Your Name:</label>
+    <input asp-for="email" /><br />
+    <label>Enter Your password:</label>
+    <input asp-for="password" /><br />
+    <button type="submit">Login</button>
+</form>
